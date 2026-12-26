@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Govind 👋
 
-<!--
-**GOVINDGOWTHAM8/GOVINDGOWTHAM8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Full Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- Interested in Web Development and Software Engineering.
+- Learning Data Structures and Algorithms.
+- Building full-stack web applications.
+- Improving my problem-solving and coding skills.
+
+## Technical Skills
+
+- **Languages:** C++, Java, Python, JavaScript
+- **Frontend:** HTML, CSS, React.js
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB, MySQL
+- **Tools:** Git, GitHub, VS Code
+
+## Projects
+- Event Management Website
+- Smart Task Management System
+- Full Stack Blog Application
+- ChitChat Application
+
+## Coding Profiles
+- GitHub: https://github.com/GOVINDGOWTHAM8
+
+## Currently Learning
+- Advanced React.js
+- Backend Development
+- Data Structures and Algorithms
+
+⭐ Thanks for visiting my profile!
